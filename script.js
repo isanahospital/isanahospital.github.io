@@ -68,8 +68,8 @@
   if(birds&&Sound){birds.addEventListener('click',chirpTwice);$('dove').addEventListener('click',chirpTwice)}
   else if(birds)birds.hidden=true;
 
-  /* Contact us: the Email card opens the visitor's email app. Many computers have none set up, so there the address is copied too. */
-  var mailCard=$('mail');
+  /* The Email card (Contact us, and the footer of the other pages) opens the visitor's email app. Many computers have none set up, so there the address is copied too. */
+  var mailCard=document.querySelector('a[href^="mailto:"]');
   if(mailCard&&navigator.clipboard&&window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)mailCard.addEventListener('click',function(){
     navigator.clipboard.writeText('isanahospital@gmail.com').then(function(){
       var note=mailCard.querySelector('.copied'),ask=mailCard.querySelector('.ask');
@@ -126,7 +126,6 @@
     });
   })();
 
-  $('year').textContent=new Date().getFullYear();
   updateLabels();
   paintHeader();
 })();

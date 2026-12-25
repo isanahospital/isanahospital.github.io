@@ -380,19 +380,27 @@ details p{padding:0 30px 28px}
 .visit .photo{border-radius:var(--round);min-height:0;aspect-ratio:3/1}
 
 /* ---------- Bottom of the page ---------- */
-.site-footer{margin:var(--gap);padding:20px 20px 32px;border-radius:var(--round);background:var(--navy);color:#D5E3E6}
+.site-footer{margin:var(--gap)}
 .contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.contacts a{display:flex;align-items:center;gap:18px;min-height:112px;padding:14px 26px;border-radius:26px;background:rgba(255,255,255,.08);font-size:1.0625rem;line-height:1.4;transition:background-color .15s}
-.contacts a:hover{background:var(--teal)}
-.contacts .icon{width:56px;height:56px;padding:15px;border-radius:50%;background:var(--gold);color:var(--navy)}
-.contacts b{display:block;font-size:1.75rem;font-weight:700;letter-spacing:-.01em;color:#fff;white-space:nowrap}
-.footer-row{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:44px 24px 30px}
-.site-footer .logo img:first-child{width:92px}
-.site-footer .logo img+img{width:106px}
-.footer-row nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 30px}
-.footer-row nav a{padding:5px 0;font-weight:600}
-.footer-row nav a:hover{color:var(--gold-light)}
-.copyright{padding:22px 24px 0;border-top:1px solid rgba(255,255,255,.16);font-size:1rem}
+.contacts a{display:flex;align-items:center;gap:18px;min-height:112px;padding:14px 26px;border-radius:30px;background:#fff;font-size:1.0625rem;line-height:1.4;transition:background-color .15s,color .15s}
+.contacts a:hover{background:var(--navy);color:#fff}
+.contacts .copied:not(:empty){display:block}
+.contacts .icon{width:56px;height:56px;padding:15px;border-radius:50%;background:var(--teal);color:#fff}
+.contacts b{display:block;font-size:1.75rem;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.contacts .mail b{font-size:1.375rem;white-space:normal}
+@media(min-width:1101px){.contacts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1100px){.contacts .mail{grid-column:1/-1}}
+@media(max-width:380px){.contacts .mail b{font-size:1.125rem;letter-spacing:-.02em}}
+/* The navy bar: emblem, Telugu name, English name, and the way back up */
+.foot-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px 20px 32px;border-radius:var(--round);background:var(--navy);color:#fff}
+.contacts + .foot-bar{margin-top:var(--gap)}
+.foot-logo{display:flex;align-items:center;gap:22px;min-width:0}
+.foot-logo img{flex:none;width:auto;height:62px}
+.foot-logo img:first-child{height:84px}
+.to-top{display:flex;align-items:center;gap:16px;flex:none;min-height:56px;font-weight:600}
+.to-top i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--navy);transition:background-color .15s}
+.to-top .icon{transform:rotate(-90deg)}
+.to-top:hover i{background:var(--gold)}
 .call-bar{display:none}
 
 /* ---------- Small computers ---------- */
@@ -417,8 +425,6 @@ details p{padding:0 30px 28px}
   .header-row{gap:12px;padding:0 18px 0 20px}
   .logo img:first-child,.site-header:not(.solid) .logo img:first-child{width:58px}
   .logo img+img,.site-header:not(.solid) .logo img+img{width:66px}
-  .site-footer .logo img:first-child{width:92px}
-  .site-footer .logo img+img{width:106px}
   .nav{margin-left:0;gap:4px}
   .nav a{padding:4px 11px}
   .header-buttons{gap:5px}
@@ -526,14 +532,14 @@ details p{padding:0 30px 28px}
   .cta{gap:12px;padding-left:22px}
   .visit address{margin:14px 0 26px;font-size:1.125rem}
   .visit .photo{aspect-ratio:14/5;border-radius:24px}
-  .site-footer{padding:10px 10px 26px}
   .contacts{grid-template-columns:1fr;gap:8px}
   .contacts a{min-height:88px;padding:10px 18px;border-radius:22px}
   .contacts .icon{width:52px;height:52px;padding:14px}
   .contacts b{font-size:1.5rem}
-  .footer-row{flex-direction:column;align-items:flex-start;gap:22px;padding:30px 14px 26px}
-  .footer-row nav{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;justify-content:start}
-  .copyright{padding:20px 14px 0}
+  .foot-bar{gap:12px;padding:16px 14px 16px 16px;border-radius:26px}
+  .foot-logo{gap:clamp(8px,2.6vw,16px)}
+  .foot-logo img{height:clamp(27px,8.7vw,52px)}
+  .foot-logo img:first-child{height:clamp(42px,13.4vw,72px)}
 
   .call-bar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -4px 22px rgba(13,35,58,.18);transition:transform .25s,visibility .25s}
   .call-bar.away{transform:translateY(110%);visibility:hidden}
@@ -562,6 +568,6 @@ details p{padding:0 30px 28px}
   *{animation:none!important;transition:none!important}
 }
 @media print{.call-bar,.header-buttons,.more,.ribbon{display:none!important}.site-header{position:static}}
-@media(max-width:600px){.soon ul{grid-template-columns:1fr}}
+@media(max-width:600px){.soon ul{grid-template-columns:1fr}.to-top span{display:none!important}.to-top i{width:48px;height:48px}}
 @media(max-width:360px){.team .soon img{width:84px}.team .soon li{gap:14px}.team .soon h3,html[lang=te] .team .soon h3{font-size:1.25rem}}
 @media(max-width:360px){.nameplate{padding:14px 16px;font-size:1rem}.nameplate b{font-size:1.125rem}}
