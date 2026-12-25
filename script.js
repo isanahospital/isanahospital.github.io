@@ -49,55 +49,31 @@
   /* On a slow phone the letters can arrive late and move the buttons, so look again whenever the first screen changes size */
   if(lastButton&&window.ResizeObserver){var watch=new ResizeObserver(barCheck);all('.first,.say,.act').forEach(function(el){watch.observe(el)})}
 
-  /* Bird sounds, made by the browser itself (no sound file). Browsers allow sound only after a tap,
-     so they start from the dove or the speaker button, and stop by themselves. */
-  function sing(ctx,out,at,kind){
-    function note(t,len,path,loud,wobble){
-      var o=ctx.createOscillator(),g=ctx.createGain(),n=path.length-1;
-      o.frequency.setValueAtTime(path[0],t);
-      for(var i=1;i<=n;i++)o.frequency.exponentialRampToValueAtTime(path[i],t+len*i/n);
-      if(wobble){var w=ctx.createOscillator(),d=ctx.createGain();w.frequency.value=wobble[0];d.gain.value=wobble[1];w.connect(d);d.connect(o.frequency);w.start(t);w.stop(t+len)}
-      g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(loud,t+len*.25);g.gain.setValueAtTime(loud,t+len*.55);g.gain.exponentialRampToValueAtTime(.0001,t+len);
-      o.connect(g);g.connect(place);o.start(t);o.stop(t+len+.02);
-    }
-    var r=Math.random,k=.92+r()*.16,loud=.35+r()*.4,i,t=at,place=out;
-    if(ctx.createStereoPanner){place=ctx.createStereoPanner();place.pan.value=kind==='coo'?.15:r()*1.4-.7;place.connect(out)}
-    if(kind==='coo'){note(t,.24,[470,520,500],.5);note(t+.34,.62,[520,610,585,540],.75,[6,5]);note(t+1.1,.5,[500,515,470],.5)}
-    else if(kind==='whistle'){note(t,.2,[2700*k,3250*k],loud*.7,[28,35]);note(t+.27,.3,[3050*k,2500*k,2420*k],loud*.7,[24,30])}
-    else if(kind==='trill')for(i=0;i<9;i++)note(t+i*.062,.045,[4300*k,5300*k,4700*k],loud*.45*(.5+i/16));
-    else for(i=0;i<3+Math.floor(r()*3);i++){note(t,.085,[3300*k,4500*k,3500*k],loud*.6);t+=.13+r()*.05}
+  /* The dove's two chirps, made by the browser itself (no sound file). Browsers allow sound only after a tap,
+     so they come from the dove or the speaker button: two chirps for each tap, then silence. */
+  function chirp(ctx,out,t,high,loud){
+    var o=ctx.createOscillator(),g=ctx.createGain();
+    o.frequency.setValueAtTime(3100*high,t);o.frequency.exponentialRampToValueAtTime(4500*high,t+.06);o.frequency.exponentialRampToValueAtTime(3300*high,t+.15);
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(loud,t+.04);g.gain.setValueAtTime(loud,t+.08);g.gain.exponentialRampToValueAtTime(.0001,t+.16);
+    o.connect(g);g.connect(out);o.start(t);o.stop(t+.18);
   }
-  var Sound=window.AudioContext||window.webkitAudioContext,birds=$('birds'),air=null,volume,later=[];
-  function quiet(){
-    later.forEach(clearTimeout);later=[];birds.setAttribute('aria-pressed','false');
-    if(air){volume.gain.setTargetAtTime(0,air.currentTime,.12);later.push(setTimeout(function(){air.suspend()},900))}
+  var Sound=window.AudioContext||window.webkitAudioContext,birds=$('birds'),air=null,ending;
+  function chirpTwice(){
+    if(birds.getAttribute('aria-pressed')==='true')return; /* a second tap while they sound does not add more */
+    if(!air)air=new Sound();
+    birds.setAttribute('aria-pressed','true');
+    air.resume().then(function(){var t=air.currentTime+.05;chirp(air,air.destination,t,1,.2);chirp(air,air.destination,t+.32,1.06,.16)});
+    clearTimeout(ending);ending=setTimeout(function(){birds.setAttribute('aria-pressed','false');air.suspend()},1000);
   }
-  function startBirds(){
-    if(!air){
-      air=new Sound();volume=air.createGain();volume.gain.value=0;
-      var echo=air.createDelay(1),back=air.createGain(),wet=air.createGain();
-      echo.delayTime.value=.19;back.gain.value=.3;wet.gain.value=.22;
-      volume.connect(air.destination);volume.connect(echo);echo.connect(back);back.connect(echo);echo.connect(wet);wet.connect(air.destination);
-    }
-    later.forEach(clearTimeout);later=[];birds.setAttribute('aria-pressed','true');
-    air.resume();volume.gain.cancelScheduledValues(0);volume.gain.setTargetAtTime(.45,air.currentTime,.15);
-    var kinds=['coo','chirp','whistle','chirp','trill','chirp','coo','whistle','trill','chirp'],when=0;
-    for(var i=0;i<20;i++){(function(kind){later.push(setTimeout(function(){sing(air,volume,air.currentTime+.05,kind)},when))})(kinds[i%10]);when+=700+Math.random()*900+(kinds[i%10]==='coo'?900:0)}
-    later.push(setTimeout(quiet,when+1200));
-  }
-  function toggleBirds(){birds.getAttribute('aria-pressed')==='true'?quiet():startBirds()}
-  if(birds&&Sound){
-    birds.addEventListener('click',toggleBirds);$('dove').addEventListener('click',toggleBirds);
-    document.addEventListener('visibilitychange',function(){if(document.hidden&&air)quiet()});
-    if('IntersectionObserver' in window)new IntersectionObserver(function(seen){if(!seen[0].isIntersecting&&birds.getAttribute('aria-pressed')==='true')quiet()}).observe($('dove'));
-  }else if(birds)birds.hidden=true;
+  if(birds&&Sound){birds.addEventListener('click',chirpTwice);$('dove').addEventListener('click',chirpTwice)}
+  else if(birds)birds.hidden=true;
 
   /* Contact us: the message form. Web3Forms turns each message into an email to the hospital.
      Its key is in data-key on the form in contact.html. Without a key nothing is sent, and the page says so. */
   var form=$('message-form');
   if(form&&!form.getAttribute('data-key')&&/(^|\.)(github\.io|isanahospital\.com)$/.test(location.hostname))$('write').hidden=true; /* the real website never shows a form that cannot send */
   if(form)(function(){
-    var result=$('result'),busy=false,call='<a href="tel:+918869246555">08869 246555</a>';
+    var result=$('result'),busy=false,call='<a href="tel:+917799620444">77996 20444</a>';
     var say={
       sent:['మీ మెసేజ్ వెళ్లింది. ధన్యవాదాలు.','Your message has been sent. Thank you.'],
       failed:['మెసేజ్ వెళ్లలేదు. మళ్లీ ప్రయత్నించండి, లేదా కాల్ చేయండి: '+call,'The message was not sent. Please try again, or call '+call],

@@ -290,6 +290,7 @@ html[lang=te] .founder p{font-size:clamp(1.25rem,1.65vw,1.4375rem);line-height:1
 .reach .icon{width:60px;height:60px;padding:16px;border-radius:50%;background:var(--teal);color:#fff}
 .reach b{display:block;font-size:1.5rem;font-weight:700;line-height:1.35;letter-spacing:-.01em}
 .reach .main{grid-row:span 2}
+.reach .main+li{grid-column:span 2}
 .reach .main a{flex-direction:column;align-items:flex-start;justify-content:space-between;padding:30px 32px;background:var(--gold);font-size:1.375rem;font-weight:600}
 .reach .main a:hover{background:var(--navy)}
 .reach .main .icon{width:76px;height:76px;padding:20px;background:var(--navy)}
@@ -378,7 +379,7 @@ details p{padding:0 30px 28px}
 
 /* ---------- Bottom of the page ---------- */
 .site-footer{margin:var(--gap);padding:20px 20px 32px;border-radius:var(--round);background:var(--navy);color:#D5E3E6}
-.contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .contacts a{display:flex;align-items:center;gap:18px;min-height:112px;padding:14px 26px;border-radius:26px;background:rgba(255,255,255,.08);font-size:1.0625rem;line-height:1.4;transition:background-color .15s}
 .contacts a:hover{background:var(--teal)}
 .contacts .icon{width:56px;height:56px;padding:15px;border-radius:50%;background:var(--gold);color:var(--navy)}
@@ -471,6 +472,7 @@ details p{padding:0 30px 28px}
   .team small,.deg{font-size:1.0625rem}
   .reach{grid-template-columns:minmax(0,1fr);gap:10px;padding:28px 0 12px}
   .reach .main{grid-row:auto}
+  .reach .main+li{grid-column:auto}
   .reach a{min-height:88px;border-radius:24px}
   .reach .main a{gap:18px;padding:24px 22px}
   .reach .main .icon{width:60px;height:60px;padding:16px}
