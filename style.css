@@ -290,13 +290,15 @@ html[lang=te] .founder p{font-size:clamp(1.25rem,1.65vw,1.4375rem);line-height:1
 .reach .icon{width:60px;height:60px;padding:16px;border-radius:50%;background:var(--teal);color:#fff}
 .reach b{display:block;font-size:1.5rem;font-weight:700;line-height:1.35;letter-spacing:-.01em}
 .reach .main{grid-row:span 2}
-.reach .main+li{grid-column:span 2}
+.reach li.mail b{font-size:1.25rem;letter-spacing:-.015em}
+.reach .copied:not(:empty){display:block}
 .reach .main a{flex-direction:column;align-items:flex-start;justify-content:space-between;padding:30px 32px;background:var(--gold);font-size:1.375rem;font-weight:600}
 .reach .main a:hover{background:var(--navy)}
 .reach .main .icon{width:76px;height:76px;padding:20px;background:var(--navy)}
 .reach .main b{font-size:clamp(2.125rem,3.2vw,2.875rem);line-height:1.25;white-space:nowrap}
 .reach small{display:block;margin-top:8px;font-size:1.125rem;font-weight:450}
-@media(max-width:1240px){.reach a{padding:16px 18px;gap:14px}.reach li:not(.main) .icon{width:50px;height:50px;padding:13px}.reach li:not(.main) b{font-size:1.25rem}}
+@media(max-width:1240px){.reach a{padding:16px 18px;gap:14px}.reach li:not(.main) .icon{width:50px;height:50px;padding:13px}.reach li:not(.main) b{font-size:1.25rem}.reach li.mail b{font-size:1.125rem}}
+@media(max-width:380px),(min-width:1121px) and (max-width:1200px){.reach li.mail b{font-size:1.0625rem;letter-spacing:-.02em}}
 @media(min-width:901px) and (max-width:1120px){.reach{grid-template-columns:1fr 1fr}.reach .main{grid-row:auto;grid-column:1/-1}.reach .main a{flex-direction:row;align-items:center;justify-content:flex-start;gap:26px}}
 
 /* Message form. Isana Red is only for the heart, so mistakes are shown in brown. */
@@ -472,7 +474,6 @@ details p{padding:0 30px 28px}
   .team small,.deg{font-size:1.0625rem}
   .reach{grid-template-columns:minmax(0,1fr);gap:10px;padding:28px 0 12px}
   .reach .main{grid-row:auto}
-  .reach .main+li{grid-column:auto}
   .reach a{min-height:88px;border-radius:24px}
   .reach .main a{gap:18px;padding:24px 22px}
   .reach .main .icon{width:60px;height:60px;padding:16px}

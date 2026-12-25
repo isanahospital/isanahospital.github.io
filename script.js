@@ -68,6 +68,16 @@
   if(birds&&Sound){birds.addEventListener('click',chirpTwice);$('dove').addEventListener('click',chirpTwice)}
   else if(birds)birds.hidden=true;
 
+  /* Contact us: the Email card opens the visitor's email app. Many computers have none set up, so there the address is copied too. */
+  var mailCard=$('mail');
+  if(mailCard&&navigator.clipboard&&window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)mailCard.addEventListener('click',function(){
+    navigator.clipboard.writeText('isanahospital@gmail.com').then(function(){
+      var note=mailCard.querySelector('.copied'),ask=mailCard.querySelector('.ask');
+      note.innerHTML='<span class="te" lang="te">ఈమెయిల్ కాపీ అయింది</span><span class="en" lang="en">Email address copied</span>';ask.hidden=true;
+      setTimeout(function(){note.innerHTML='';ask.hidden=false},5000);
+    }).catch(function(){});
+  });
+
   /* Contact us: the message form. Web3Forms turns each message into an email to the hospital.
      Its key is in data-key on the form in contact.html. Without a key nothing is sent, and the page says so. */
   var form=$('message-form');
