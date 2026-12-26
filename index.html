@@ -2,9 +2,9 @@
 <html lang="te">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్, ఉప్పాడ | Isana Multi-Speciality Hospital</title>
-<meta name="description" content="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్, బీచ్ రోడ్, ఉప్పాడ. కుటుంబ సంరక్షణ, పిల్లల వైద్యం, జనరల్ సర్జరీ, పిల్లల సర్జరీ, మహిళల ఆరోగ్యం. త్వరలో: యూరాలజీ, రెటీనా. Isana Multi-Speciality Hospital, Uppada, near Kakinada. Phone 77996 20444.">
+<meta name="description" content="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్, బీచ్ రోడ్, ఉప్పాడ. మా కొత్త వెబ్‌సైట్ త్వరలో వస్తోంది. Isana Multi-Speciality Hospital, Uppada, near Kakinada. Our new website is coming soon. Phone 77996 20444.">
 <meta name="theme-color" content="#0D233A">
 <link rel="canonical" href="https://isanahospital.com/">
 <meta property="og:type" content="website">
@@ -15,7 +15,6 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=2">
 <link rel="icon" type="image/svg+xml" sizes="any" href="isana-emblem.svg">
 <link rel="apple-touch-icon" href="apple-icon.png?v=2">
-<link rel="stylesheet" href="style.css?v=57">
 <script>
 /* Before the page is drawn: use the language this visitor chose earlier (Telugu if none). */
 document.documentElement.classList.add('js');
@@ -24,210 +23,119 @@ try{if(localStorage.getItem('isana-lang')==='en')document.documentElement.lang='
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Hospital","name":"Isana Multi-Speciality Hospital","alternateName":"ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్","url":"https://isanahospital.com/","image":"https://isanahospital.com/share.jpg","telephone":"+917799620444","email":"isanahospital@gmail.com","address":{"@type":"PostalAddress","streetAddress":"#9-84, Beach Road (Ameenabad), Uppada, U. Kothapalli Mandal","addressLocality":"Kakinada","addressRegion":"Andhra Pradesh","postalCode":"533448","addressCountry":"IN"},"sameAs":["https://www.instagram.com/isanahospital/"]}
 </script>
+<style>
+/* Under-construction page. The full website waits on the "launch" branch. */
+@font-face{font-family:"Anek Telugu";src:url(anek-telugu.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+200C-200D,U+25CC}
+@font-face{font-family:Jost;src:url(jost.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+200E-206F}
+:root{--navy:#0D233A;--teal:#1B7D85;--gold:#EEC765;--soft:#C9DDE1}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--navy)}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template:auto minmax(220px,1fr) auto/minmax(0,1fr);color:#fff;font-family:Jost,"Anek Telugu","Century Gothic","Nirmala UI",sans-serif;font-size:1.125rem;line-height:1.5}
+html[lang=te] .en,html[lang=en] .te{display:none}
+h1,p,ul{margin:0;padding:0}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:-1}
+/* The finished picture, for phones that cannot draw the animation */
+html:not(.js) #stage,html.still #stage{background:url(builders-wide.webp) center/contain no-repeat}
+html:not(.js) #scene,html.still #scene,html:not(.js) .tools,html.still #pause{display:none}
+@media(max-aspect-ratio:1/1){html:not(.js) #stage,html.still #stage{background-image:url(builders-tall.webp)}}
+.top{display:flex;align-items:center;gap:10px;padding:10px clamp(14px,3vw,40px) 16px;background:linear-gradient(var(--navy) calc(100% - 16px),rgba(13,35,58,0))}
+.name{display:flex;align-items:center;gap:10px;min-width:0;margin-right:auto}
+.name img{display:block;height:46px;width:auto}
+.name img:last-of-type{height:40px}
+html[lang=te] .name .en,html[lang=en] .name .te{display:none}
+.tools{display:flex;gap:10px}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+.language{min-height:46px;padding:4px 20px;border-radius:23px;background:#fff;color:var(--navy);font-weight:600}
+.pause{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center}
+.pause svg{width:20px;height:20px;fill:#fff}
+.pause .play,.pause.paused .hold{display:none}.pause.paused .play{display:block}
+.language:hover{background:var(--gold)}.pause:hover{background:rgba(255,255,255,.28)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#stage{margin:0 clamp(4px,1vw,16px)}
+.panel{padding:26px clamp(14px,3vw,40px) max(18px,env(safe-area-inset-bottom));text-align:center;background:linear-gradient(rgba(13,35,58,0),var(--navy) 24px)}
+h1{font-size:clamp(1.5rem,2.9vw,2.35rem);line-height:1.3;font-weight:600;text-wrap:balance}
+.panel p{margin-top:4px;color:var(--soft);text-wrap:balance}
+html[lang=te] .panel p{line-height:1.6}
+.ways{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+.ways a{display:flex;align-items:center;gap:11px;min-height:58px;padding:6px 22px 6px 16px;border-radius:18px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;text-align:left;line-height:1.25;transition:background-color .15s}
+.ways a:hover{background:rgba(255,255,255,.24)}
+.ways svg{flex:none;width:25px;height:25px}
+.ways b{display:block;font-size:1.1875rem;font-weight:600;white-space:nowrap}
+.ways .call{background:var(--gold);color:var(--navy)}.ways .call:hover{background:#fff}
+.unseen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1000px){.ways{gap:8px}.ways a{padding:6px 14px 6px 12px;gap:9px}.ways b{font-size:1.0625rem}}
+@media(max-width:760px){
+  body{font-size:1.0625rem}
+  .top{padding:8px 12px 14px}.name img{height:40px}.name img:last-of-type{height:35px}
+  .language{min-height:44px;padding:4px 15px;font-size:1rem}.pause{width:44px;height:44px}
+  .panel{padding:22px 12px max(12px,env(safe-area-inset-bottom))}
+  .panel p{line-height:1.4;font-size:1rem}html[lang=te] .panel p{line-height:1.5}
+  .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:11px}
+  .ways a{min-height:56px;padding:5px 10px;gap:9px;border-radius:15px}
+  .ways b{font-size:clamp(1rem,4.7vw,1.1875rem)}
+  .ways .short a{min-height:46px;justify-content:center}.ways .short b{display:none}
+}
+@media(max-width:350px){.ways svg{width:20px;height:20px}.ways a{padding:5px 8px;gap:7px}.name img:last-of-type{height:30px}.name img:first-of-type{height:34px}}
+/* a phone held sideways, or a very low window: words beside the picture */
+@media(max-height:520px) and (min-aspect-ratio:4/3){
+  body{grid-template:auto 1fr/minmax(0,1fr) minmax(250px,36%);font-size:1rem}
+  .top{grid-column:2;padding:8px 14px 0 12px;background:linear-gradient(90deg,rgba(13,35,58,0),var(--navy) 12px)}.name img{height:34px}.name img:last-of-type{height:30px}
+  .language{min-height:40px;padding:2px 13px;font-size:1rem}.pause{width:40px;height:40px}
+  #stage{grid-column:1;grid-row:1/3;margin:6px}
+  .panel{grid-column:2;display:flex;flex-direction:column;justify-content:center;padding:4px 14px 8px 12px;background:linear-gradient(90deg,rgba(13,35,58,0),var(--navy) 12px);text-align:left}
+  h1{font-size:1.25rem}.panel p{font-size:.9375rem;line-height:1.35}
+  .ways{display:grid;grid-template-columns:1fr;gap:6px;margin-top:8px}.ways a{min-height:42px;padding:3px 12px}.ways b{font-size:1.0625rem;display:inline}
+  .ways{grid-template-columns:1fr 1fr}.ways li:not(.short){grid-column:1/-1}.ways .short b{display:none}.ways li:not(.short) span span{margin-right:.4em}.ways a{gap:8px;padding:3px 10px;white-space:nowrap}
+}
+@media(max-height:520px) and (min-aspect-ratio:4/3) and (max-width:800px){.name img:first-of-type{display:none}}
+</style>
 </head>
 <body>
 <!--
-  HOW THE TWO LANGUAGES WORK
-  Every piece of text is written twice: class="te" is Telugu, class="en" is English.
-  The page shows one and hides the other. When you change one, change its partner too.
+  Every piece of text is written twice: class="te" is Telugu, class="en" is English. When you change one, change its partner too.
+  The moving picture is drawn by builders.js from the logo in logo-parts.js.
 -->
+<canvas id="scene" aria-hidden="true"></canvas>
 
-<a class="skip" href="#main"><span class="te" lang="te">విషయానికి వెళ్లండి</span><span class="en" lang="en">Skip to content</span></a>
-
-<header class="site-header" id="header">
-  <div class="header-row">
-    <a class="logo" href="#top" data-label-te="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్" data-label-en="Isana Multi-Speciality Hospital" aria-label="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్"><img src="isana-emblem.svg" width="360" height="360" alt=""><img src="isana-telugu-and-english-names.svg" width="360" height="308" alt=""></a>
-    <nav id="nav" class="nav" data-label-te="ప్రధాన మెనూ" data-label-en="Main menu" aria-label="ప్రధాన మెనూ">
-      <a href="#top" aria-current="page"><span class="te" lang="te">హోమ్</span><span class="en" lang="en">Home</span></a>
-      <a href="about.html"><span class="te" lang="te">మా గురించి</span><span class="en" lang="en">About us</span></a>
-      <a href="doctors.html"><span class="te" lang="te">మా డాక్టర్లు</span><span class="en" lang="en">Our doctors</span></a>
-      <a href="#care"><span class="te" lang="te">వైద్య సేవలు</span><span class="en" lang="en">Our care</span></a>
-      <a href="contact.html"><span class="te" lang="te">సంప్రదించండి</span><span class="en" lang="en">Contact us</span></a>
-    </nav>
-    <div class="header-buttons">
-      <a class="place-link" href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="te" lang="te">బీచ్ రోడ్, ఉప్పాడ</span><span class="en" lang="en">Beach Road, Uppada</span></a>
-      <a class="round" href="tel:+917799620444" data-label-te="కాల్ చేయండి 77996 20444" data-label-en="Call 77996 20444" aria-label="కాల్ చేయండి 77996 20444"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
-      <a class="round" href="https://wa.me/918309718248" target="_blank" rel="noopener" data-label-te="వాట్సాప్" data-label-en="WhatsApp" aria-label="వాట్సాప్"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
-      <button type="button" id="language" class="language"><span class="te" lang="en">English</span><span class="en" lang="te">తెలుగు</span></button>
-      <button type="button" id="menu" class="menu" aria-expanded="false" aria-controls="nav" data-label-te="మెనూ" data-label-en="Menu" aria-label="మెనూ"><span></span><span></span><span></span></button>
-    </div>
+<header class="top">
+  <div class="name"><img src="isana-emblem.svg" width="360" height="360" alt=""><img class="te" src="isana-telugu-name-with-descriptor-for-dark-background.svg" width="1060" height="505" lang="te" alt="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్"><img class="en" src="isana-english-name-with-descriptor-for-dark-background.svg" width="1060" height="358" lang="en" alt="Isana Multi-Speciality Hospital"></div>
+  <div class="tools">
+    <button type="button" id="pause" class="pause" aria-pressed="false" data-label-te="యానిమేషన్ ఆపండి" data-label-en="Pause the animation" aria-label="యానిమేషన్ ఆపండి"><svg class="hold" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+    <button type="button" id="language" class="language"><span class="te" lang="en">English</span><span class="en" lang="te">తెలుగు</span></button>
   </div>
 </header>
 
-<main id="main">
+<div id="stage"></div>
 
-<!-- FIRST SCREEN: the logo's dove flies in over the three rings, rising like the sun from the sea at Uppada. -->
-<section id="top" class="first">
-  <div class="sky">
-    <div class="say">
-      <h1><span class="te" lang="te">అందరికీ సంపూర్ణ సంరక్షణ.</span><span class="en" lang="en">Holistic care for everyone.</span></h1>
-      <p class="second"><span class="te" lang="en">Holistic care for everyone.</span><span class="en" lang="te">అందరికీ సంపూర్ణ సంరక్షణ.</span></p>
-    </div>
-    <div class="sun" aria-hidden="true"><div class="glow"></div>
-      <svg viewBox="30 30 1000 1000"><defs><linearGradient id="ring-gold" gradientUnits="userSpaceOnUse" x1="886.27" y1="193.72" x2="181.57" y2="874.25"><stop offset="0" stop-color="#F4C956"/><stop offset="0.25" stop-color="#E4B44A"/><stop offset="0.5" stop-color="#D49E3C"/><stop offset="0.75" stop-color="#C88E2E"/><stop offset="1" stop-color="#C08224"/></linearGradient></defs><path fill="#0D233A" d="M78.77 530A451.23 451.23 0 1 1 981.23 530A451.23 451.23 0 1 1 78.77 530Z"/><path fill="#1B7D85" d="M127.75 530A402.25 402.25 0 1 1 932.25 530A402.25 402.25 0 1 1 127.75 530Z"/><path fill="#fff" d="M174.18 530A355.82 355.82 0 1 1 885.82 530A355.82 355.82 0 1 1 174.18 530Z"/><path fill="url(#ring-gold)" fill-rule="evenodd" d="M30 530A500 500 0 1 1 1030 530A500 500 0 1 1 30 530ZM80.83 530A449.17 449.17 0 1 0 979.17 530A449.17 449.17 0 1 0 80.83 530Z"/></svg></div>
-    <svg class="boat" viewBox="0 0 120 70" aria-hidden="true"><path d="M58 52V6" stroke="#0D233A" stroke-width="2.6"/><path d="M55 9C38 20 27 33 22 46H55Z" fill="#fff"/><path d="M55 9C49 22 47 34 48 46H55Z" fill="#dfe9e8"/><path d="M61 14C74 24 82 35 85 46H61Z" fill="#C5A059"/><path d="M6 46C30 54 84 54 116 40C110 56 101 66 92 70H26C17 66 10 57 6 46Z" fill="#0D233A"/><path d="M9 51C34 58 82 58 112 47" fill="none" stroke="#C5A059" stroke-width="2.4"/></svg>
-    <!-- The dove from the vector logo, in three layers (far wing, body, near wing), so that the wings can move. At rest it is exactly the logo's dove. -->
-    <div class="dove" id="dove" aria-hidden="true"><div class="bird"><svg class="wing-far" viewBox="148.1 27.5 764.6 1007.6"><path fill="#fff" d="M652.6 364.41L644.67 354.54C640.31 349.09 626.36 332.26 624.29 329.81L371.29 30C347.13 87.29 337.06 149.42 350.06 211.59C373.7 283 458 384 571.4 451.6L622.9 426.3Z"/><path fill="#0D233A" d="M589.41 415.36L600.23 425.17C617.4 408.32 616.83 408.19 643.79 380.54L633.4 369.84L377.55 67.15C370.37 89.09 366.19 110.35 364.28 132.89C360.18 181.44 368.15 206.88 369.97 214.89C392 276 468 364 556 420L574 411L589.41 415.36L600.23 425.17Z"/></svg><svg class="bird-body" viewBox="148.1 27.5 764.6 1007.6"><defs><linearGradient id="dove-gold" gradientUnits="userSpaceOnUse" x1="817.49" y1="305.97" x2="303.98" y2="963.25"><stop offset="0" stop-color="#EABD51"/><stop offset="0.25" stop-color="#DFB049"/><stop offset="0.5" stop-color="#D49F3D"/><stop offset="0.75" stop-color="#C78D2E"/><stop offset="1" stop-color="#C18425"/></linearGradient></defs><path fill="#0D233A" d="M456.12 798.8L458.77 790.75L418.14 792.72C416.04 792.99 413.2 793.75 405.13 795.34C400.74 799.64 390.17 810.11 388.54 811.78L301.78 900.95C275.14 928.34 264.29 939.08 258.15 945.35C295.36 981.24 338.48 1010.69 379.39 1030L456.12 798.8Z"/><path fill="#1B7D85" d="M485.22 767.28C488.8 763.82 492.61 759.79 503.9 747.39L602.39 639.31C609.68 631.31 645.08 592.16 649.76 586.85C663.13 571.72 683.68 549.53 695.91 535.24L695.91 513.39C686.45 508.27 674.32 504.65 649.64 487.59C645.9 484.99 629.32 472.51 615.34 458.24C612.25 455.08 607.49 450.36 601.27 443.39L572.45 431.53L584.9 455.8L597.6 527.5L567.58 568.82C534.89 608.22 495.63 633.57 447.43 636.6C436.61 657.96 423.09 687.02 386.44 769.47C379.51 771.21 375.03 768.67 376.49 775.26C375.67 778.94 378.06 779.07 374.9 781.13C373.77 781.85 377 779.84 380.52 780.2C382.62 780.42 396.66 780.58 401.99 779.87C418.86 777.62 426.48 776.58 429.18 776.12C436.4 774.89 440.52 774.52 445.7 773.63C448.88 773.08 451.98 772.54 462.3 771.05C463.26 770.92 471.07 769.47 472.02 769.32C480.22 768.12 478.41 768.12 485.22 767.28Z"/><path fill="url(#dove-gold)" d="M269.16 955.47L404.74 816.37C418.33 802.44 416.14 805.74 438.78 801.34C446.62 799.82 478.99 796.53 517.33 787.6C580.29 772.95 609.07 758.97 636.97 741.85C674.02 719.12 705.06 692.41 729.03 658.35C751.51 626.4 767.39 587.91 775.46 550.73C783.67 512.91 782.98 489.88 792.15 459.07C796.32 445.02 804.68 419.2 823.19 406.35C836.66 397 879.19 376.6 910.2 375.89C885.69 348.66 878.51 343.75 866.6 336C861.75 332.84 850.54 316.3 823.43 298.14C811.41 290.07 795.35 281.58 778.11 278.84C767.59 277.18 754.93 277.19 742.68 280.32C726.41 284.48 712.64 292.15 700.01 301.74C680.07 316.86 671.73 327.24 639.91 362.77C628.83 375.15 583.12 422.27 572.49 431.49C623.63 497.97 665.81 514.43 686.35 524.03C677.67 533.56 669.01 543.73 667.04 545.9L475.31 756.65C464.07 758.45 443.69 761.98 429.44 764.11C425.57 764.69 394.83 769.22 390.65 769.44C382.77 769.86 383.78 769.87 372.68 771.38L149.8 801.63C172.4 847.08 214.33 906.46 269.16 955.47Z"/></svg><svg class="wing-near" viewBox="148.1 27.5 764.6 1007.6"><defs><linearGradient id="dove-low" gradientUnits="userSpaceOnUse" x1="284.15" y1="398.60" x2="384.72" y2="547.72"><stop offset="0" stop-color="#186974"/><stop offset="0.125" stop-color="#196E79"/><stop offset="0.25" stop-color="#186A75"/><stop offset="0.375" stop-color="#19727C"/><stop offset="0.5" stop-color="#19727C"/><stop offset="0.625" stop-color="#19717B"/><stop offset="0.75" stop-color="#186C76"/><stop offset="0.875" stop-color="#17626F"/><stop offset="1" stop-color="#17616E"/></linearGradient><linearGradient id="dove-up" gradientUnits="userSpaceOnUse" x1="209.23" y1="287.88" x2="387.73" y2="486.11"><stop offset="0" stop-color="#165F6C"/><stop offset="0.125" stop-color="#176470"/><stop offset="0.25" stop-color="#186874"/><stop offset="0.375" stop-color="#196D78"/><stop offset="0.5" stop-color="#176571"/><stop offset="0.625" stop-color="#165A68"/><stop offset="0.75" stop-color="#165B68"/><stop offset="0.875" stop-color="#165F6C"/><stop offset="1" stop-color="#17626E"/></linearGradient></defs><path fill="#fff" d="M350.06 211.59C298.1 172.95 242.37 119.75 231.44 108.47L180.83 56.31C175.11 77.86 162.65 107.58 164.5 158.02C166.07 200.19 177.83 235.1 191.26 262.62L170.9 247.86C168.22 308.13 176.95 354.76 216.46 398.78L189.29 389.81C197.8 440.58 217.34 475.55 258.82 505.01L240.9 504C261.35 550.5 287.92 579.34 335.44 594.5L320.19 598.28C335.62 613 366.47 651.5 439.17 653.43L447.43 636.6L567.58 568.82L571.9 430.9L589.41 415.36C555.88 363.46 540.48 334.02 504.59 310.07L394.6 236.66C377.64 225.35 371.18 220.21 369.97 214.89Z"/><path fill="url(#dove-low)" d="M459.13 530.45L459.13 508.08C453.63 500.6 455.12 502.55 449.79 494.41L484.45 494.41L484.45 471.67C454.34 462.28 440.69 448.06 436.69 444.19C422.74 430.68 413.85 415.94 408 390.48C399.61 386.57 393.05 384.11 384.46 379.99C370.41 373.24 359.55 367.87 352.8 364.59C344.44 360.54 331.13 353.4 323.3 348.99C316.38 345.1 304.1 337.72 302 336.48C293.9 331.71 291.99 329.92 284.56 323.93C280.99 325.37 275.23 321.11 261.86 313.04L293.38 339.06L280.72 340.91C250.95 323.57 217.2 303.28 188.08 279.16C188.68 293.93 190.03 341.81 221.99 379.31C265.36 430.18 323.27 443.86 339.69 450.95C282.44 437.57 259.32 432.3 211.49 413.65C220.3 439.77 233.41 466.38 263.36 487.86C304.41 517.31 347.74 522.11 368.73 525.71L379.1 543.93L459.13 543.93L459.13 530.45Z"/><path fill="url(#dove-up)" d="M484.45 478.09L484.45 471.67C454.34 462.28 440.69 448.06 436.69 444.19C422.74 430.68 413.85 415.94 408 390.48C399.61 386.57 393.05 384.11 384.46 379.99C370.41 373.24 359.55 367.87 352.8 364.59C344.44 360.54 331.13 353.4 323.3 348.99C316.38 345.1 304.1 337.72 302 336.48C293.9 331.71 291.99 329.92 284.56 323.93C280.99 325.37 275.23 321.11 261.86 313.04L293.38 339.06L280.72 340.91C250.95 323.57 217.2 303.28 188.08 279.16C188.68 293.93 190.03 341.81 221.99 379.31C262.31 426.59 315.16 441.74 335.6 449.33L484.45 478.09Z"/><path fill="#0D233A" d="M397.48 400.91L407.77 389.42C432.45 400.02 438.32 402.57 451.44 408.05C455.39 408.08 467.46 407.98 469.23 408.09C472.67 408.31 471.57 406.46 474.78 407.72L474.78 386.13C440.33 355.6 381.45 324.47 330.2 280.71C280.67 238.43 227.76 180.62 205.7 108.76L189.42 91.98C179.96 134.74 181.38 171.32 189.75 205.2C202.24 255.78 228.8 297.38 273.46 334.12C292.74 349.98 343.32 377.27 397.48 400.91ZM447.41 636.64L448 637.2C496.2 634.2 535.5 608.8 568.2 569.4L576.78 558.45C547.87 558.25 548.07 559.52 530.24 555.57C514.16 552 501.73 545.66 490.78 538.31C479.16 530.51 470.2 521.53 459.99 509.3L449.85 519.98C421.05 522.6 423.66 522.68 403.38 523.87C385.37 524.93 374.75 524.02 371.64 524.57C360.92 526.45 365.01 525.28 354.16 525.93C343.38 526.57 330.73 526.47 308.24 524.99C292.74 523.97 283.17 522.93 268.09 520.93C286.99 553.97 317.97 571.98 336.37 577.45C382.06 591.06 413.13 580.63 432.96 577.66C405.16 590.13 384.1 598.96 350.87 604.66C377.7 627.08 409.14 638.05 447.41 636.64Z"/><path fill="#1B7D85" d="M572.45 431.53C502.79 329.57 528.54 356.83 418.4 282.39C332.56 224.38 270.29 176.05 188.26 90.79C199.72 150.75 230.93 201.16 272.1 245.57C343.08 322.09 405.46 347.46 471.97 401.88C423.21 381.56 412.65 376.05 393.34 368.91C396.87 428.81 418.88 464.54 478.44 484.04C448.01 484.21 456.58 484.42 429.36 483.1C431.88 485.59 429.64 486.47 432.36 490.86C434.23 493.87 433.71 494.86 437.03 500.8C442.53 510.66 446.2 514.78 447.17 516.37C450.08 521.09 449.15 519.14 452.71 523.39C458.07 529.81 464 536.04 470.98 541.72C476.86 546.5 483.7 551.29 491.29 555.35C498.08 558.98 506.14 562.24 512.81 564.21C520 566.33 528.5 568.01 535.92 568.66C548.9 569.78 555.24 569.57 567.58 568.82L589 573.8L635.6 576.4L660 549.5L686.35 524.03C665.81 514.43 623.63 497.97 572.49 431.49Z"/></svg></div></div>
-    <div class="beat" aria-hidden="true"></div>
-    <!-- The logo's heart: it appears as the dove arrives, the gold line draws across it, then it beats gently. -->
-    <div class="heart" aria-hidden="true"><svg viewBox="27.3 27.8 1005.4 720.9"><defs><linearGradient id="pulse-gold" gradientUnits="userSpaceOnUse" x1="739.88" y1="191.55" x2="421.15" y2="599.50"><stop offset="0" stop-color="#E3B148"/><stop offset="0.25" stop-color="#DEAB46"/><stop offset="0.5" stop-color="#D29A39"/><stop offset="0.75" stop-color="#C98A2E"/><stop offset="1" stop-color="#C28327"/></linearGradient><mask id="pulse-draw" maskUnits="userSpaceOnUse" x="0" y="0" width="1060" height="776"><path class="ecg" pathLength="1" d="M20 401.5H408L458 285L541 530L634 200L690 401.5H1040" fill="none" stroke="#fff" stroke-width="130" stroke-miterlimit="9"/></mask></defs><path class="heart-red" fill="#DC0C32" d="M529.94 113.67C490.13 63.94 437.59 34.99 378.21 30.57C325.67 26.66 272.43 42.96 231.81 77.35C183.2 118.49 160.72 178.27 160.83 235.92C160.94 292.54 181.62 349.23 209.12 398.2C245.24 462.51 322.69 541.8 354.79 573.31L492.24 708.24C497.52 713.42 509.04 725.17 529.98 746.19C546.25 730.05 563.95 711.94 567.78 708.19L707.53 570.98C728.3 550.59 806.96 471.44 845.9 406.62C875.64 357.11 900.16 292.84 899.13 232.13C898.19 176.67 876.62 119.63 830.59 79.35C787.51 41.66 730.04 25.59 676.45 31.02C616.11 37.12 567.14 67.66 529.94 113.67Z"/><g mask="url(#pulse-draw)"><path fill="#fff" d="M816.14 446.71C817.71 446.55 817.55 447.81 818.69 446.71L985 446.71L985 355.75L723.08 355.75L678.73 200.86C677.63 196.99 674.65 178.67 655.23 168.14C644.14 162.12 628.1 160.99 615.07 167.52C594.98 177.6 591.92 195.21 589.92 201.93L537.25 379.27L500.29 276.64C491.48 252.17 474.03 246.08 461.62 244.72C448.71 243.3 426.91 247.48 415.64 272.47L377.96 355.75L30 355.75L30 446.71L401.69 446.71C413.65 446.71 439.18 447.25 452.89 411.1L497.66 537.35C498.97 541.04 503.29 557.82 523.18 566.97C536.46 573.09 551.11 571.32 561.38 565.86C580.52 555.68 583.75 539.77 586.19 531.56L633.82 371.54L646.92 416.42C647.71 419.12 652.49 431.07 663.95 438.72C677.16 447.55 688.88 446.71 692.8 446.71L816.14 446.71Z"/><path fill="url(#pulse-gold)" d="M1009.43 426.03L1009.43 376.7L707.82 376.7L659.38 208.05C658.32 204.37 655.34 183.02 633.4 183.97C613.74 184.83 611.34 201.76 607.38 215.13L539.06 445.34L483.34 290.07C480.39 281.88 476.99 267.51 460.51 265.55C440.56 263.17 434.59 280.54 433.25 283.51L391.2 376.7L50.53 376.7L50.53 426.03L389.18 426.03C407.66 426.03 412.6 426.71 418.86 423.44C423.02 421.26 427.52 417.52 430.28 411.45L455.04 357.16L515.5 526.2C516.95 530.24 521.18 550.71 541.85 550C562 549.32 565.04 531.06 568.48 519.5L634.04 298.88L665.02 405.38C666.36 409.99 668.33 418.61 679.21 423.96C683.78 426.2 689.08 426.03 705.33 426.03L1009.43 426.03Z"/></g></svg></div>
-  </div>
-  <div class="sea">
-    <svg class="waves" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C160 16 300 52 480 36S800 14 980 34S1290 54 1440 30V260H0Z" fill="#176a74"/><path d="M0 66C200 46 330 86 560 66S900 46 1100 68S1330 82 1440 62V260H0Z" fill="#124a5a"/><path d="M0 98C180 80 380 114 620 96S1000 82 1180 100S1360 108 1440 94V260H0Z" fill="#0D233A"/></svg>
-    <svg class="shine" viewBox="0 0 400 78" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-linecap="round"><path d="M40 12H360" stroke="#ecc765" stroke-width="5"/><path d="M92 25H290" stroke="#fff" stroke-width="5"/><path d="M120 38H330" stroke="#ecc765" stroke-width="4"/><path d="M150 51H262" stroke="#fff" stroke-width="4"/><path d="M176 64H240" stroke="#ecc765" stroke-width="3.5"/></svg>
-    <button type="button" id="birds" class="birds" aria-pressed="false" data-label-te="పక్షుల కిలకిలలు వినండి" data-label-en="Hear the birds" aria-label="పక్షుల కిలకిలలు వినండి"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="full" d="M3.500 9.500v5H7l5 4.200V5.300L7 9.500Z"/><path class="on" d="M15.500 9.200a4 4 0 0 1 0 5.600M18 6.700a7.500 7.500 0 0 1 0 10.600"/><path class="off" d="M16 9.700l4.600 4.600M20.600 9.700L16 14.300"/></svg></button>
-    <div class="act">
-      <a class="call" id="call" href="tel:+917799620444"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><b><span class="te" lang="te">కాల్ చేయండి</span><span class="en" lang="en">Call<i class="long"> the hospital</i></span></b><small>77996 20444</small></span></a>
-      <a href="https://wa.me/918309718248" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8.2 8.2 0 1 1 8.4 19z"/><path d="M9 9.2c.2 3 2.6 5.400 5.700 5.700l1-1.500-2-1-1 .8c-1-.5-1.600-1.100-2-2l.8-1-1-2z"/></svg><span><b><span class="te" lang="te">వాట్సాప్</span><span class="en" lang="en">WhatsApp</span></b><small>83097 18248</small></span></a>
-      <a href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span><b><span class="te" lang="te">దారి చూడండి</span><span class="en" lang="en">Directions</span></b><small><span class="te" lang="te"><i class="far">బీచ్ రోడ్, </i>ఉప్పాడ</span><span class="en" lang="en"><i class="far">Beach Road, </i>Uppada</span></small></span></a>
-      <p class="op-line"><span class="te" lang="te">ఓపీ సమయాల కోసం కాల్ చేసి అడగండి.</span><span class="en" lang="en">Please call to confirm OP timings.</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- THE REST OF THE PAGE rises over the sea -->
-<div class="sheet">
-<a class="more" href="#welcome" data-label-te="ఇంకా చూడండి" data-label-en="See more" aria-label="ఇంకా చూడండి"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-
-<section id="welcome" class="welcome">
-  <div class="welcome-text">
-    <h2><span class="te" lang="te">మనసుకు దగ్గరైన వైద్యం.</span><span class="en" lang="en">Care that feels close to&nbsp;home.</span></h2>
-    <ul class="years">
-      <li><b>1986</b><span class="te" lang="te">జనప్రియ హాస్పిటల్ ప్రారంభం</span><span class="en" lang="en">Janapriya Hospital begins</span></li>
-      <li><b>2017</b><span class="te" lang="te">ఈశాన ప్రారంభం</span><span class="en" lang="en">Isana begins</span></li>
-      <li><b>2</b><span class="te" lang="te">హాస్పిటళ్లు, ఒకే&nbsp;కుటుంబం</span><span class="en" lang="en">hospitals, one&nbsp;family</span></li>
-    </ul>
-  </div>
-  <div class="figure">
-    <img src="doctors-3d.webp?v=2" srcset="doctors-3d-small.webp?v=2 760w, doctors-3d.webp?v=2 1180w" sizes="(max-width:900px) 88vw, 42vw" width="1180" height="1270" loading="lazy" data-alt-te="నవ్వుతున్న ఇద్దరు డాక్టర్లు" data-alt-en="Two smiling doctors" alt="నవ్వుతున్న ఇద్దరు డాక్టర్లు">
-    <!-- The ring names stand in one column, each with a line to its ring: gold is Warmth, navy is Safety, teal is Calm (brand book). -->
-    <span class="tag t1"><span class="te" lang="te">ఆత్మీయత</span><span class="en" lang="en">Warmth</span></span><span class="tag t2"><span class="te" lang="te">భద్రత</span><span class="en" lang="en">Safety</span></span><span class="tag t3"><span class="te" lang="te">ప్రశాంతత</span><span class="en" lang="en">Calm</span></span>
-  </div>
-</section>
-
-<section id="care" class="care wrap">
-  <h2><span class="te" lang="te">మా వైద్య సేవలు</span><span class="en" lang="en">Our care</span></h2>
-  <div class="bento">
-    <article class="card">
-      <span class="num" aria-hidden="true">01</span>
-      <div class="card-pic"><svg viewBox="4 4 72 74" aria-hidden="true"><circle cx="25" cy="17" r="10" fill="#0D233A"/><path d="M8 74V47a17 17 0 0 1 34 0V74Z" fill="#0D233A"/><circle cx="56" cy="21" r="9" fill="#1B7D85"/><path d="M40 74V50a16 16 0 0 1 32 0V74Z" fill="#1B7D85"/><g stroke="#fff" stroke-width="3"><circle cx="41" cy="45" r="8.5" fill="#C5A059"/><path d="M28 75.5V68a13 13 0 0 1 26 0V75.5Z" fill="#C5A059"/></g></svg></div>
-      <h3><span class="te" lang="te">కుటుంబ సంరక్షణ</span><span class="en" lang="en">Family care</span></h3>
-      <ul class="offers"><li><span class="te" lang="te">పిల్లల వైద్యం</span><span class="en" lang="en">Children’s care</span></li></ul>
-      <p><span class="te" lang="te">రోజువారీ ఆరోగ్య సమస్యల గురించి మాట్లాడటానికి, తర్వాత ఏం చేయాలో తెలుసుకోవడానికి, మీ సందేహాలు అడగడానికి ఒక చోటు.</span><span class="en" lang="en">A place to talk through everyday health concerns, understand your next steps, and ask the questions on your mind.</span></p>
-    </article>
-    <article class="card">
-      <span class="num" aria-hidden="true">02</span>
-      <div class="card-pic"><svg viewBox="4 6 72 74" aria-hidden="true"><g transform="rotate(45 40 40)"><path d="M33 40V6a7 7 0 0 1 14 0V40Z" fill="#0D233A"/><path fill="#C5A059" d="M33 43h14v6H33z"/><path d="M33 52H47V66C47 76 41 83 33 86Z" fill="#1B7D85"/></g></svg></div>
-      <h3><span class="te" lang="te">సర్జరీ సేవలు</span><span class="en" lang="en">Surgical services</span></h3>
-      <ul class="offers"><li><span class="te" lang="te">జనరల్ సర్జరీ</span><span class="en" lang="en">General surgery</span></li><li><span class="te" lang="te">పిల్లల సర్జరీ</span><span class="en" lang="en">Pediatric surgery</span></li></ul>
-      <p><span class="te" lang="te">మీ సమస్యను అర్థం చేసుకుని, ఉన్న దారులన్నీ మాట్లాడుకుని, మీరు నిశ్చింతగా నిర్ణయం తీసుకునేలా సమయం ఇస్తాం.</span><span class="en" lang="en">Thoughtful surgical consultations, with time to understand your concern, discuss your options, and make an informed decision.</span></p>
-    </article>
-    <div class="photo big"><img src="consultation-anime.webp" width="1200" height="1200" loading="lazy" data-alt-te="రోగి చెప్పేది శ్రద్ధగా వింటున్న డాక్టర్" data-alt-en="A doctor listening to a patient" alt="రోగి చెప్పేది శ్రద్ధగా వింటున్న డాక్టర్"></div>
-    <article class="card wide">
-      <span class="num" aria-hidden="true">03</span>
-      <div class="card-pic"><svg viewBox="4 4 72 74" aria-hidden="true"><circle cx="53" cy="13" r="7" fill="#0D233A"/><circle cx="40" cy="19" r="13" fill="#0D233A"/><path d="M14 74C14 52 22 37 40 37S66 52 66 74Z" fill="#1B7D85"/><path d="M27 41.5C38 48 50 60 55 74H45C40 62 31 52 21 47Z" fill="#C5A059"/></svg></div>
-      <h3><span class="te" lang="te">మహిళల ఆరోగ్యం</span><span class="en" lang="en">Women’s health</span></h3>
-      <p><span class="te" lang="te">వ్యక్తిగత సమస్యలకు తగిన గోప్యత, శ్రద్ధతో మహిళల ఆరోగ్యం గురించి గౌరవంగా మాట్లాడే చోటు.</span><span class="en" lang="en">Respectful conversations about women’s health, with the privacy and attention that personal concerns deserve.</span></p>
-    </article>
-    <div class="soon">
-      <h3><span class="te" lang="te">త్వరలో మా హాస్పిటల్‌లో</span><span class="en" lang="en">Coming soon to Isana</span></h3>
-      <ul><li><i><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M29 35C35 42 37 54 38 70M51 35C45 42 43 54 42 70" fill="none" stroke="#C5A059" stroke-width="5" stroke-linecap="round"/><path d="M30 12C17 8 6 21 8 37C10 52 23 57 31 49C37 42 28 38 28 32C28 26 38 24 37 17C36.500 14.500 33 13 30 12Z" fill="#0D233A"/><path d="M50 12C63 8 74 21 72 37C70 52 57 57 49 49C43 42 52 38 52 32C52 26 42 24 43 17C43.500 14.500 47 13 50 12Z" fill="#1B7D85"/></svg></i><b><span class="te" lang="te">యూరాలజీ <small>(మూత్ర సమస్యలు)</small></span><span class="en" lang="en">Urology <small>(urinary problems)</small></span></b></li><li><i><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M6 40C18 18 62 18 74 40C62 62 18 62 6 40Z" fill="#fff" stroke="#0D233A" stroke-width="6" stroke-linejoin="round"/><circle cx="40" cy="40" r="14" fill="#1B7D85"/><circle cx="40" cy="40" r="6.500" fill="#0D233A"/><circle cx="45.500" cy="34.500" r="3.500" fill="#C5A059"/></svg></i><b><span class="te" lang="te">రెటీనా <small>(కంటి సమస్యలు)</small></span><span class="en" lang="en">Retina <small>(eye problems)</small></span></b></li></ul>
-    </div>
-  </div>
-</section>
-
-<section id="promises" class="promises">
-  <div class="promises-text">
-    <h2><span class="te" lang="te">మా 5 వాగ్దానాలు</span><span class="en" lang="en">Our 5 promises</span></h2>
-    <ol class="steps">
-        <li><span class="te" lang="te">మీ భద్రతే మా మొదటి బాధ్యత.</span><span class="en" lang="en">Your safety is our first duty.</span></li>
-        <li><span class="te" lang="te">మీతో కలిసి నిర్ణయిస్తాం.</span><span class="en" lang="en">We decide with you, not for you.</span></li>
-        <li><span class="te" lang="te">మీ జబ్బునే కాదు, మిమ్మల్ని చూస్తాం.</span><span class="en" lang="en">We see you, not just your illness.</span></li>
-        <li><span class="te" lang="te">మీ కష్ట సమయాన్ని తేలిక చేస్తాం.</span><span class="en" lang="en">We make hard days a little easier.</span></li>
-        <li><span class="te" lang="te">అందరికీ ఒకే ఆదరణ.</span><span class="en" lang="en">The same care for everyone.</span></li>
-    </ol>
-  </div>
-</section>
-
-<section id="community" class="community">
-  <div class="ribbon" aria-hidden="true"><div><span class="te" lang="te">ఉప్పాడ</span><span class="en" lang="en">Uppada</span> <i>/</i> <span class="te" lang="te">కాకినాడ</span><span class="en" lang="en">Kakinada</span> <i>/</i> <span class="te" lang="te">ఉప్పాడ</span><span class="en" lang="en">Uppada</span> <i>/</i> <span class="te" lang="te">కాకినాడ</span><span class="en" lang="en">Kakinada</span> <i>/</i> <span class="te" lang="te">ఉప్పాడ</span><span class="en" lang="en">Uppada</span> <i>/</i> <span class="te" lang="te">కాకినాడ</span><span class="en" lang="en">Kakinada</span> <i>/</i> </div></div>
-  <div class="community-cards">
-    <a href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener">
-      <span class="stars" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span>
-      <h3><span class="te" lang="te">రోగుల అనుభవాలు</span><span class="en" lang="en">Patient experiences</span></h3>
-      <p><span class="te" lang="te">గూగుల్‌లో రివ్యూలు చదవండి</span><span class="en" lang="en">Read reviews on Google</span></p><svg class="go" aria-hidden="true"><use href="#i-arrow"/></svg>
-    </a>
-    <a href="https://www.instagram.com/isanahospital/" target="_blank" rel="noopener">
-      <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
-      <h3>@isanahospital</h3>
-      <p><span class="te" lang="te">ఇన్‌స్టాగ్రామ్‌లో ఫాలో అవ్వండి</span><span class="en" lang="en">Follow on Instagram</span></p><svg class="go" aria-hidden="true"><use href="#i-arrow"/></svg>
-    </a>
-  </div>
-</section>
-
-<section id="questions" class="questions wrap">
-  <h2><span class="te" lang="te">తరచుగా అడిగే ప్రశ్నలు</span><span class="en" lang="en">Common questions</span></h2>
-  <div>
-      <details open>
-        <summary><span class="te" lang="te">ఓపీ సమయాలు ఎప్పుడు?</span><span class="en" lang="en">What are the OP timings?</span></summary>
-        <p><span class="te" lang="te">ఓపీ సమయాల కోసం కాల్ చేయండి:</span><span class="en" lang="en">Call to confirm OP timings:</span> <a class="link" href="tel:+917799620444">77996 20444</a></p>
-      </details>
-      <details>
-        <summary><span class="te" lang="te">వచ్చేటప్పుడు ఏం తీసుకురావాలి?</span><span class="en" lang="en">What should I bring?</span></summary>
-        <p><span class="te" lang="te">మీ పాత రిపోర్టులు, ఇప్పుడు వాడుతున్న మందులు తీసుకురండి. మీకున్న సందేహాలు ఏవైనా మొహమాటం లేకుండా అడగండి.</span><span class="en" lang="en">Bring your previous reports and current medicines, and feel free to ask any questions you have.</span></p>
-      </details>
-      <details>
-        <summary><span class="te" lang="te">సర్జన్‌ను కలిసే ముందు ఏం చేయాలి?</span><span class="en" lang="en">What should I do before I meet the surgeon?</span></summary>
-        <p><span class="te" lang="te">సంబంధించిన స్కాన్లు, రిపోర్టులు, గతంలో జరిగిన సర్జరీల వివరాలు తీసుకురండి. చికిత్స, కోలుకోవడం గురించి మీ ప్రశ్నలు రాసుకుని రండి; కలిసి మాట్లాడుకుందాం.</span><span class="en" lang="en">Bring relevant scans, reports, and details of any previous operations. Write down your questions about treatment and recovery so we can discuss them together.</span></p>
-      </details>
-  </div>
-</section>
-
-<section id="visit" class="visit">
-  <div class="photo"><img src="building.webp" srcset="building-small.webp 1100w, building.webp 2000w" sizes="98vw" width="2000" height="668" loading="lazy" data-alt-te="ఈశాన హాస్పిటల్ భవనం" data-alt-en="The Isana hospital building" alt="ఈశాన హాస్పిటల్ భవనం"></div>
-  <div class="visit-text">
-    <svg class="visit-rings" viewBox="30 30 1000 1000" aria-hidden="true" fill="#fff" fill-rule="evenodd"><path d="M30 530A500 500 0 1 1 1030 530A500 500 0 1 1 30 530ZM80.83 530A449.17 449.17 0 1 0 979.17 530A449.17 449.17 0 1 0 80.83 530Z"/><path fill="#0D233A" d="M79.29 530A450.71 450.71 0 1 1 980.71 530A450.71 450.71 0 1 1 79.29 530ZM129.3 530A400.7 400.7 0 1 0 930.7 530A400.7 400.7 0 1 0 129.3 530Z"/><path opacity=".75" d="M127.75 530A402.25 402.25 0 1 1 932.25 530A402.25 402.25 0 1 1 127.75 530ZM174.18 530A355.82 355.82 0 1 0 885.82 530A355.82 355.82 0 1 0 174.18 530Z"/></svg>
-    <h2><span class="te" lang="te">ఏదైనా అవసరమైతే కాల్ చేయండి.</span><span class="en" lang="en">Call us if you need anything.</span></h2>
-    <address><span class="te" lang="te">#9-84, బీచ్ రోడ్ (అమీనాబాద్), ఉప్పాడ, ఉ.&nbsp;కొత్తపల్లి మండలం, కాకినాడ, ఆంధ్రప్రదేశ్ 533448</span><span class="en" lang="en">#9-84, Beach Road (Ameenabad), Uppada, U.&nbsp;Kothapalli Mandal, Kakinada, Andhra Pradesh 533448</span></address>
-    <a class="cta light" href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener"><span class="te" lang="te">గూగుల్ మ్యాప్స్‌లో చూడండి</span><span class="en" lang="en">See us on Google Maps</span><i><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></i></a>
-  </div>
-</section>
-
-</div>
+<main class="panel">
+  <h1><span class="te" lang="te">మా కొత్త వెబ్‌సైట్ త్వరలో వస్తోంది</span><span class="en" lang="en">Our new website is coming soon</span></h1>
+  <p><span class="te" lang="te">హాస్పిటల్ ఎప్పటిలాగే పనిచేస్తోంది. ఓపీ సమయాల కోసం కాల్ చేసి అడగండి.</span><span class="en" lang="en">The hospital is working as usual. Please call to confirm OP timings.</span></p>
+  <ul class="ways">
+    <li><a class="call" href="tel:+917799620444"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span><span class="te" lang="te">కాల్ చేయండి</span><span class="en" lang="en">Call</span> <b>77996 20444</b></span></a></li>
+    <li><a href="https://wa.me/918309718248" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg><span><span class="te" lang="te">వాట్సాప్</span><span class="en" lang="en">WhatsApp</span> <b>83097 18248</b></span></a></li>
+    <li class="short"><a href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="te" lang="te">దారి చూడండి</span><span class="en" lang="en">Directions</span> <b><span class="te" lang="te">బీచ్ రోడ్, ఉప్పాడ</span><span class="en" lang="en">Beach Road, Uppada</span></b></span></a></li>
+    <li class="short"><a href="mailto:isanahospital@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span><span class="te" lang="te">ఈమెయిల్</span><span class="en" lang="en">Email</span> <b>isanahospital@gmail.com</b></span></a></li>
+  </ul>
 </main>
 
-<footer class="site-footer">
-  <ul class="contacts">
-    <li><a href="tel:+917799620444"><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg><span><span class="te" lang="te">మొబైల్</span><span class="en" lang="en">Mobile</span><b>77996 20444</b></span></a></li>
-    <li><a href="https://wa.me/918309718248" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><span><span class="te" lang="te">వాట్సాప్</span><span class="en" lang="en">WhatsApp</span><b>83097 18248</b></span></a></li>
-    <li class="mail"><a href="mailto:isanahospital@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><span class="ask"><span class="te" lang="te">ఈమెయిల్</span><span class="en" lang="en">Email</span></span><span class="copied" role="status"></span><b>isanahospital<wbr>@gmail.com</b></span></a></li>
-  </ul>
-  <div class="foot-bar">
-    <div class="foot-logo"><img src="isana-emblem.svg" width="360" height="360" alt="" loading="lazy"><img src="isana-telugu-name-with-descriptor-for-dark-background.svg" width="1060" height="505" lang="te" alt="ఈశాన మల్టీస్పెషాలిటీ హాస్పిటల్" loading="lazy"><img src="isana-english-name-with-descriptor-for-dark-background.svg" width="1060" height="358" lang="en" alt="Isana Multi-Speciality Hospital" loading="lazy"></div>
-    <a class="to-top" href="#top" data-label-te="పైకి వెళ్లండి" data-label-en="Back to top" aria-label="పైకి వెళ్లండి"><span class="te" lang="te">పైకి వెళ్లండి</span><span class="en" lang="en">Back to top</span><i><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
-  </div>
-</footer>
-
-<div class="call-bar" id="call-bar">
-  <a href="tel:+917799620444"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span class="te" lang="te">కాల్</span><span class="en" lang="en">Call</span></a>
-  <a href="https://wa.me/918309718248" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><span class="te" lang="te">వాట్సాప్</span><span class="en" lang="en">WhatsApp</span></a>
-  <a href="https://www.google.com/maps?cid=6252755092720834144" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="te" lang="te">దారి</span><span class="en" lang="en">Find us</span></a>
-  <a href="#care"><svg class="icon" aria-hidden="true"><use href="#i-care"/></svg><span class="te" lang="te">సేవలు</span><span class="en" lang="en">Our care</span></a>
-</div>
-
-<svg width="0" height="0" class="icon-store" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.250 11.400 11.400 0 0 0 3.600.570 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1 11.400 11.400 0 0 0 .570 3.600 1 1 0 0 1-.250 1Z"/></symbol>
-  <symbol id="i-mobile" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M8 1.500h8A2.500 2.500 0 0 1 18.500 4v16a2.500 2.500 0 0 1-2.500 2.500H8A2.500 2.500 0 0 1 5.500 20V4A2.500 2.500 0 0 1 8 1.500ZM7.500 5v12.500h9V5ZM12 18.800a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400Z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 1.500a7.700 7.700 0 0 1 7.700 7.700c0 5.500-7.700 13.300-7.700 13.300S4.300 14.700 4.300 9.200A7.700 7.700 0 0 1 12 1.500Zm0 4.900a2.900 2.900 0 1 0 0 5.800 2.900 2.900 0 0 0 0-5.800Z"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.200" cy="6.800" r="1.300" fill="currentColor"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5.5h18v13H3zM3.500 6l8.500 7 8.500-7"/></symbol>
   <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.030-.967-.273-.099-.471-.148-.670.150-.197.297-.767.966-.940 1.164-.173.199-.347.223-.644.075-.297-.150-1.255-.463-2.390-1.475-.883-.788-1.480-1.761-1.653-2.059-.173-.297-.018-.458.130-.606.134-.133.298-.347.446-.520.149-.174.198-.298.298-.497.099-.198.050-.371-.025-.520-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.510-.173-.008-.371-.010-.570-.010-.198 0-.520.074-.792.372-.272.297-1.040 1.016-1.040 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.200 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.360.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.570-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884 2.640 0 5.122 1.030 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .160 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413Z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M3.500 12h17M13.500 5l7 7-7 7"/></symbol>
-  <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m4 8.500 8 8 8-8"/></symbol>
-  <symbol id="i-care" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3.500A1.500 1.500 0 0 1 10.500 2h3A1.500 1.500 0 0 1 15 3.500V9h5.500a1.500 1.500 0 0 1 1.500 1.500v3a1.500 1.500 0 0 1-1.500 1.500H15v5.500a1.500 1.500 0 0 1-1.500 1.500h-3A1.500 1.500 0 0 1 9 20.500V15H3.500A1.500 1.500 0 0 1 2 13.500v-3A1.500 1.500 0 0 1 3.500 9H9Z"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.800 3.150 6.400 7.050 1-5.100 5 1.200 7L12 17.900l-6.300 3.300 1.200-7-5.100-5 7.050-1Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 1.500a7.700 7.700 0 0 1 7.700 7.700c0 5.500-7.700 13.300-7.700 13.300S4.300 14.700 4.300 9.200A7.700 7.700 0 0 1 12 1.500Zm0 4.900a2.900 2.900 0 1 0 0 5.800 2.900 2.900 0 0 0 0-5.800Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 5.5h18v13H3zM3.500 6l8.500 7 8.500-7"/></symbol>
 </svg>
-
-<script src="script.js?v=31"></script>
+<script>
+(function(){
+  var page=document.documentElement,pause=document.getElementById('pause');
+  function labels(){var on=pause.classList.contains('paused'),l=page.lang==='en'?'en':'te';pause.setAttribute('aria-label',on?(l==='en'?'Play the animation':'యానిమేషన్ మొదలుపెట్టండి'):pause.getAttribute('data-label-'+l))}
+  labels();
+  document.getElementById('language').addEventListener('click',function(){
+    page.lang=page.lang==='en'?'te':'en';try{localStorage.setItem('isana-lang',page.lang)}catch(e){}labels();if(window.isanaScene)window.isanaScene.resize();
+  });
+  new MutationObserver(labels).observe(pause,{attributes:true,attributeFilter:['class']});
+})();
+</script>
+<script src="logo-parts.js?v=1"></script>
+<script src="builders.js?v=1"></script>
 </body>
 </html>
